@@ -58,9 +58,12 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-*<img width="371" height="625" alt="{DE7CF925-3EF8-4695-981B-A182AC562AFC}" src="https://github.com/user-attachments/assets/f03e8147-3f33-4434-bc99-d5521e59f219" />
-<img width="1043" height="415" alt="{7B5AF557-0415-436C-A627-D55258BB413E}" src="https://github.com/user-attachments/assets/414b977e-4fa8-4711-888d-ec1091d9a15c" />
-<img width="1053" height="418" alt="{05332D85-DD73-48B6-8D44-9FB136310E5D}" src="https://github.com/user-attachments/assets/e432d91c-7e3d-444b-ae0b-c0457ab34c65" />
+*<img width="403" height="696" alt="{07C0E773-4B18-4045-9D60-12804CBD20BC}" src="https://github.com/user-attachments/assets/44060644-e69e-4152-a408-7e420fa5a9b0" />
+<img width="1201" height="440" alt="{3B22E6DE-1065-4954-9B69-F8F2E835C292}" src="https://github.com/user-attachments/assets/cddf2fbe-12a6-4759-a33a-c9bb1caa323d" />
+
+
+<img width="1207" height="455" alt="{30FECAF4-3F34-468C-B33B-C6EAC70968B2}" src="https://github.com/user-attachments/assets/49f5dff5-ce38-4032-81f4-1cb4999c5508" />
+
 
 
 *
@@ -69,9 +72,12 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### B. Negative displacement of core
 
-*<img width="374" height="630" alt="{133FD46E-54D5-4177-A1CC-7C6A1C99D57E}" src="https://github.com/user-attachments/assets/ce8f6654-019a-4d7b-882f-a4b17d9d550d" />
-<img width="1044" height="398" alt="{11CCD6C8-7952-4482-8144-3F7856354ECA}" src="https://github.com/user-attachments/assets/9b35d44f-5811-4bbb-ba6a-b5543fa227cd" />
-<img width="1039" height="402" alt="{4216F6CE-3721-4E1B-8B20-FCF7B5FF201B}" src="https://github.com/user-attachments/assets/1d888207-b595-47a2-9fef-5512a3006428" />
+*<img width="401" height="697" alt="{10790984-73DE-494F-82EE-F2B875636E0B}" src="https://github.com/user-attachments/assets/85437b3a-d19f-42c9-97c1-79b3a188f5b3" />
+
+<img width="1201" height="441" alt="{36ED7A5D-BA9C-4EFC-91AA-AF05A063EFA2}" src="https://github.com/user-attachments/assets/e89a980f-0ea7-4a0c-a54c-c8773be07562" />
+
+<img width="1200" height="450" alt="{17D40ABD-7E73-48CB-94B8-0652AA1A5087}" src="https://github.com/user-attachments/assets/cf86c5fb-3b8e-457c-b157-5ad7e0b62f13" />
+
 
 
 *
